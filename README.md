@@ -1,4 +1,4 @@
-# bybit-card
+# virtual-credit-card
 
 加密货币实操教程合集，目前收录三篇教程。
 
